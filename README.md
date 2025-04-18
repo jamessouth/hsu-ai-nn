@@ -1,2 +1,2 @@
-# hsu-ai-kaggle-titanic
-kaggle assignment for HSU AI class
+# hsu-ai-nn
+neural network assignment for HSU AI class
